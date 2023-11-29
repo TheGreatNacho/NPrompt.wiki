@@ -15,7 +15,7 @@ Start by importing NPrompt into your C# Project
 using NachoPrompt
 ```
 You can prompt the user for various input types
-```
+```csharp
 bool a = NPrompt.AskYesNo();
 int b = NPrompt.AskInt();
 float c = NPrompt.AskFloat();
